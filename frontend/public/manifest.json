@@ -1,0 +1,6 @@
+{
+  "short_name": "ShipLog",
+  "name": "ShipLog",
+  "start_url": ".",
+  "display": "standalone"
+}
